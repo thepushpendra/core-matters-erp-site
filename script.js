@@ -1,5 +1,5 @@
 /**
- * Core Matters ERP marketing site — tiny progressive enhancement.
+ * JewelDesk marketing site — tiny progressive enhancement.
  * - Mobile nav toggle
  * - Current year
  * - Optional download URL override via ?download=... (must be https)
@@ -25,7 +25,7 @@
   if (year) year.textContent = String(new Date().getFullYear());
 
   // Allow overriding the download link without editing the file:
-  //   index.html?download=https://github.com/.../releases/download/v0.1.4/CoreMattersERP-Setup.exe
+  //   index.html?download=https://github.com/.../releases/download/v0.1.4/JewelDesk-Setup.exe
   const param = new URLSearchParams(window.location.search).get("download");
   if (param) {
     try {

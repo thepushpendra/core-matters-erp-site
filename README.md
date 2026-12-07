@@ -1,6 +1,6 @@
-# Core Matters ERP — marketing website
+# JewelDesk — marketing website
 
-Static, single-page marketing site for Core Matters ERP. No build step required.
+Static, single-page marketing site for JewelDesk. No build step required.
 
 ## Files
 
@@ -24,7 +24,7 @@ python3 -m http.server 8080 --directory website
 The download buttons point to the official installer asset (direct `.exe` download) for the current release:
 
 ```
-https://github.com/thepushpendra/core-matters-erp-site/releases/download/v0.1.5/CoreMattersERP-0.1.5-x64-Setup.exe
+https://github.com/thepushpendra/core-matters-erp-site/releases/download/v0.1.5/JewelDesk-0.1.5-x64-Setup.exe
 ```
 
 The “View all releases” link points to the releases page.
@@ -32,13 +32,13 @@ The “View all releases” link points to the releases page.
 When you publish a new installer, update the `href` on every element marked with `data-download-link` in `index.html` (and the visible URL text in the requirements card) to the new release asset URL, for example:
 
 ```
-https://github.com/thepushpendra/core-matters-erp/releases/download/v0.1.5/CoreMattersERP-Setup-0.1.4.exe
+https://github.com/thepushpendra/core-matters-erp/releases/download/v0.1.5/JewelDesk-Setup-0.1.4.exe
 ```
 
 You can also test an override without editing files:
 
 ```
-index.html?download=https://github.com/.../releases/download/v0.1.5/CoreMattersERP-Setup.exe
+index.html?download=https://github.com/.../releases/download/v0.1.5/JewelDesk-Setup.exe
 ```
 
 (Only `https:` URLs are accepted.)

@@ -24,21 +24,26 @@ python3 -m http.server 8080 --directory website
 The download buttons point to the official installer asset (direct `.exe` download) for the current release:
 
 ```
-https://github.com/thepushpendra/core-matters-erp-site/releases/download/v0.1.5/JewelDesk-0.1.5-x64-Setup.exe
+https://github.com/thepushpendra/core-matters-erp-site/releases/download/v0.1.6/JewelDesk-0.1.6-x64-Setup.exe
 ```
+
+The source repository (`JewelDesk`) is private, so the public installer
+must be uploaded as a release asset on `core-matters-erp-site`. Keep both the
+asset name (`JewelDesk-<version>-x64-Setup.exe`, produced by `electron-builder.yml`)
+and the tag (`v<version>`) in step with `APP_VERSION` in `src/config/version.ts`.
 
 The “View all releases” link points to the releases page.
 
 When you publish a new installer, update the `href` on every element marked with `data-download-link` in `index.html` (and the visible URL text in the requirements card) to the new release asset URL, for example:
 
 ```
-https://github.com/thepushpendra/core-matters-erp/releases/download/v0.1.5/JewelDesk-Setup-0.1.4.exe
+https://github.com/thepushpendra/core-matters-erp-site/releases/download/v0.1.6/JewelDesk-0.1.6-x64-Setup.exe
 ```
 
 You can also test an override without editing files:
 
 ```
-index.html?download=https://github.com/.../releases/download/v0.1.5/JewelDesk-Setup.exe
+index.html?download=https://github.com/thepushpendra/core-matters-erp-site/releases/download/v0.1.6/JewelDesk-0.1.6-x64-Setup.exe
 ```
 
 (Only `https:` URLs are accepted.)

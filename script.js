@@ -25,7 +25,7 @@
   if (year) year.textContent = String(new Date().getFullYear());
 
   // Allow overriding the download link without editing the file:
-  //   index.html?download=https://github.com/.../releases/download/v0.1.4/JewelDesk-Setup.exe
+  //   index.html?download=https://github.com/.../releases/download/v0.1.6/JewelDesk-0.1.6-x64-Setup.exe
   const param = new URLSearchParams(window.location.search).get("download");
   if (param) {
     try {
